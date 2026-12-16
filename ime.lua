@@ -14,6 +14,7 @@ local app2Ime = {
     Alfred = abc,
     Calendar = abc,
     Herdr = abc,
+    Rex = abc,
     ['IntelliJ IDEA'] = abc,
     ['Google Chrome'] = abc,
 }
