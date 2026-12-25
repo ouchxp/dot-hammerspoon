@@ -7,6 +7,7 @@ configWatcher = hs.pathwatcher.new(os.getenv("HOME") .. "/.hammerspoon/", reload
 
 -- require "window" -- use rectangle instead
 require "caffeine"
+require "dock"
 require "ime"
 require("hs.ipc")
 hs.ipc.cliInstall("/opt/homebrew")

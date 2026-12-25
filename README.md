@@ -17,6 +17,7 @@ Start Hammerspoon and allow it under System Settings > Privacy & Security > Acce
 | File | Status | What it does |
 | --- | --- | --- |
 | `caffeine.lua` | On | Menu bar icon that keeps the Mac awake |
+| `dock.lua` | On | Keeps the Dock on the primary screen |
 | `ime.lua` | On | Switches to the ABC input source when a listed app gets focus |
 | `shortcut.lua` | On | Opens apps with `alt` + a number |
 | `utils.lua` | On | Helpers for config reload and on-screen messages |
